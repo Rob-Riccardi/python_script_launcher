@@ -1,0 +1,5 @@
+A Python script launcher is a tool designed to run multiple independent Python scripts at the same time, rather than executing them one after another. By leveraging parallel processing (via subprocesses, threading, or multiprocessing), it allows several tasks to run concurrently in separate processes.
+
+This significantly improves workflow and productivity by eliminating idle wait times between tasks. For example, instead of waiting for one script to finish before starting the next, data processing, file handling, automation tasks, or experiments can all run simultaneously. This is especially useful in research, development, and lab environments where multiple routines—such as data collection, analysis, and logging—can operate independently.
+
+As a result, overall execution time is reduced, system resources are used more efficiently, and users can focus on higher-level tasks rather than manually managing script execution. It also enables better scalability, as new scripts can be added to the launcher without disrupting existing workflows, making it a flexible solution for growing projects.
